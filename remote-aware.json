@@ -1,0 +1,9 @@
+{
+  "id": "bake-hex-today",
+  "name": "Bake HEX Today",
+  "public": false,
+  "domain": null,
+  "faces": [],
+  "health_url": null,
+  "notes": "Local Vite desk (5177). Job peer of stakehex.today — rebuild, not scrape. Publish Pages only after footer ask yes + push unlock."
+}
