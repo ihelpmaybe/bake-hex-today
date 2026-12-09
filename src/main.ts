@@ -93,7 +93,7 @@ root.innerHTML = `
 
     <main class="shell" id="view"></main>
 
-    <footer class="foot">
+    <div class="foot">
       <div class="foot-inner">
         <a href="#/">Home</a>
         <a href="#/account">Account</a>
@@ -104,7 +104,7 @@ root.innerHTML = `
         <a href="https://hexstats.today/" target="_blank" rel="noopener">HEX Daily Stats</a>
         <div class="tiny">Unofficial read-only tool. No wallet connect. / focuses address · Ctrl+Enter loads. Not financial advice. © Bake HEX Today.</div>
       </div>
-    </footer>
+    </div>
   </div>
 `;
 
@@ -628,8 +628,10 @@ function bindCommon() {
     const cur = input?.value || "";
     document.querySelectorAll<HTMLButtonElement>(".price-preset").forEach((b) => {
       const on = b.dataset.price === cur;
-      b.style.borderColor = on ? "var(--accent)" : "";
-      b.style.color = on ? "var(--accent)" : "";
+      b.classList.toggle("is-on", on);
+      b.style.borderColor = "";
+      b.style.color = "";
+      b.style.background = "";
     });
   }
   paintPricePresets();

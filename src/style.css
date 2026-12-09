@@ -185,7 +185,7 @@ a:hover {
   padding: 0.9rem 1rem;
 }
 
-.pillar h3 {
+.pillar h2 {
   margin: 0 0 0.35rem;
   font-size: 0.95rem;
 }
@@ -284,6 +284,12 @@ button:disabled {
   padding: 0.35rem 0.55rem;
   font-size: 0.78rem;
   font-weight: 700;
+}
+
+.price-presets .ghost.is-on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
 }
 
 .filter-strip {
