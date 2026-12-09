@@ -93,7 +93,7 @@ root.innerHTML = `
 
     <main class="shell">
       <div id="view"></div>
-      <div class="foot">
+      <nav class="foot" aria-label="Bake links">
         <div class="foot-inner">
           <a href="#/">Home</a>
           <a href="#/account">Account</a>
@@ -104,7 +104,7 @@ root.innerHTML = `
           <a href="https://hexstats.today/" target="_blank" rel="noopener">HEX Daily Stats</a>
           <div class="tiny">Unofficial read-only tool. No wallet connect. / focuses address · Ctrl+Enter loads. Not financial advice. © Bake HEX Today.</div>
         </div>
-      </div>
+      </nav>
     </main>
   </div>
 `;
