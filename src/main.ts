@@ -91,20 +91,21 @@ root.innerHTML = `
       </div>
     </header>
 
-    <main class="shell" id="view"></main>
-
-    <div class="foot">
-      <div class="foot-inner">
-        <a href="#/">Home</a>
-        <a href="#/account">Account</a>
-        <a href="#/create-test-stakes">Create test</a>
-        <a href="#/roadmap">Roadmap</a>
-        <a href="../hsi-today/">HSI Today</a>
-        <a href="https://hex.com" target="_blank" rel="noopener">HEX.com</a>
-        <a href="https://hexstats.today/" target="_blank" rel="noopener">HEX Daily Stats</a>
-        <div class="tiny">Unofficial read-only tool. No wallet connect. / focuses address · Ctrl+Enter loads. Not financial advice. © Bake HEX Today.</div>
+    <main class="shell">
+      <div id="view"></div>
+      <div class="foot">
+        <div class="foot-inner">
+          <a href="#/">Home</a>
+          <a href="#/account">Account</a>
+          <a href="#/create-test-stakes">Create test</a>
+          <a href="#/roadmap">Roadmap</a>
+          <a href="../hsi-today/">HSI Today</a>
+          <a href="https://hex.com" target="_blank" rel="noopener">HEX.com</a>
+          <a href="https://hexstats.today/" target="_blank" rel="noopener">HEX Daily Stats</a>
+          <div class="tiny">Unofficial read-only tool. No wallet connect. / focuses address · Ctrl+Enter loads. Not financial advice. © Bake HEX Today.</div>
+        </div>
       </div>
-    </div>
+    </main>
   </div>
 `;
 
