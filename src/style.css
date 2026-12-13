@@ -53,12 +53,12 @@ body {
   color: var(--text);
 }
 
-a {
+.app a {
   color: inherit;
   text-decoration: none;
 }
 
-a:hover {
+.app a:hover {
   color: var(--accent);
 }
 
@@ -217,10 +217,11 @@ label {
   margin-bottom: 0.3rem;
 }
 
-input,
-select,
-button,
-textarea {
+/* Scope to the app shell — never hit shared #ihmb-footer Copy / chrome */
+.app input,
+.app select,
+.app button,
+.app textarea {
   font: inherit;
   border-radius: 0.5rem;
   border: 1px solid var(--line);
